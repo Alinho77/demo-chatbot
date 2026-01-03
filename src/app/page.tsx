@@ -22,7 +22,7 @@ export default function HomePage() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="max-w-3xl">
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
-              Votre agence connectee 24/7, l&apos;assistant qui travaille pour vous
+              Votre agence connectée 24/7, l&apos;assistant qui travaille pour vous
             </h1>
             <p className="text-base md:text-lg text-blue-100 mb-8">
               Qualifie les prospects, propose des biens, et transmet un resume a l&apos;agence.

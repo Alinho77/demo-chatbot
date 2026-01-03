@@ -1,12 +1,12 @@
-'use client'
+"use client";
 
-import { useApp } from '@/context/AppContext'
-import ChatBubbleButton from './ChatBubbleButton'
-import ChatWindow from './ChatWindow'
-import DemoArrow from './DemoArrow'
+import { useApp } from "@/context/AppContext";
+import ChatBubbleButton from "./ChatBubbleButton";
+import ChatWindow from "./ChatWindow";
+import DemoArrow from "./DemoArrow";
 
 export default function ChatWidget() {
-  const { chatState } = useApp()
+  const { chatState } = useApp();
 
   return (
     <>
@@ -14,5 +14,5 @@ export default function ChatWidget() {
       <ChatBubbleButton />
       {chatState.isOpen && <ChatWindow />}
     </>
-  )
+  );
 }
